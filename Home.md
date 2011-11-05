@@ -1,1 +1,23 @@
-Welcome to the wahjam wiki!
+Wahjam lets you play with other musicians online.  It works on Windows, Mac OS X, and Linux and is open source GPL software.
+
+This is a fork of Ninjam, we're trying to restart development of this excellent software.
+
+## Get the code
+
+1. Make sure you have the Git version control system installed.  See http://git-scm.com/ for downloads and more information.
+
+2. Clone the Wahjam repository: `git clone git://github.com/wahjam/wahjam.git`
+
+3. See `README` for hints about building for Windows, Mac OS X, and Linux.
+
+## How to contribute
+
+* Try building and let us know if there are any issues.
+* Write wiki documentation on building and using the software.
+* Good at making websites?  Help us make ours at http://wahjam.org/.
+* Send pull requests with your code changes.
+
+## How to contact us
+
+* Join #wahjam IRC on irc.oftc.net.
+* Use the Issue Tracker (see top) for bug reports.
