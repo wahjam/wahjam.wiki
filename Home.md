@@ -21,4 +21,4 @@ This is a fork of Ninjam, we're trying to restart development of this excellent 
 
 * Use the Issue Tracker (see top) for bug reports.
 * Join #wahjam IRC on irc.oftc.net.
-* Join the mailing list at http://groups.google.com/group/wahjam.
+* Email wahjam@googlegroups.com or join the mailing list at http://groups.google.com/group/wahjam.
