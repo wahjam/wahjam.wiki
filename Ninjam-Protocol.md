@@ -53,7 +53,7 @@ Server reply to Client Auth User.  The payload layout is:
 
     Offset Type    Field
     0x0    uint8_t Flag
-    0x1    ...     Error Message (NUL-terminated, variable-length)
+    0x1    ...     Error Message (NUL-terminated)
     x+0x0  uint8_t Max Channels
 
 The Error Message field is optional.  If it is omitted then the Max Channels
@@ -78,12 +78,56 @@ Informs clients that bpm/bpi have changed.  The payload layout is:
 
 Changing bpm/bpi takes effect on the next interval.
 
+### Server Userinfo Change Notify (0x0x03)
+Informs clients that a new user has joined or channels have changed.  The
+payload layout is:
+
+    Offset Type    Field
+    0x0    uint8_t Active
+    0x1    uint8_t Channel Index
+    0x2    int16_t Volume (dB gain, 0=0dB, 10=1dB, -30=-3dB, etc)
+    0x4    int8_t  Pan [-128, 127]
+    0x5    uint8_t Flags
+    0x6    ...     Username (NUL-terminated)
+    x+0x0  ...     Channel name (NUL-terminated)
+
+There may be one or more channel changes in a single message.
+
+When a user logs out all their channels will be deactivated.
+
+### Server Download Interval Begin (0x04)
+Informs clients of a new interval.  The payload layout is:
+
+    Offset Type        Field
+    0x0    uint8_t[16] GUID (binary)
+    0x10   uint32_t    Estimated Size
+    0x14   uint8_t[4]  FourCC
+    0x18   uint8_t     Channel Index
+    0x19   ...         Username (NUL-terminated)
+
+If the GUID field is zero then the download should be stopped.
+
+If the FourCC field is zero then the download is complete.
+
+If the FourCC field contains "OGGv" then this is a valid Ogg Vorbis encoded
+download.
+
+### Server Download Interval Write (0x05)
+Transfers audio data to clients.  The payload layout is:
+
+    Offset Type        Field
+    0x0    uint8_t[16] GUID (binary)
+    0x10   uint8_t     Flags
+    0x11   ...         Audio Data
+
+If the Flags field has bit 0 set then this download should be aborted.
+
 ### Client Auth User (0x80)
 Client reply to Server Auth Challenge message.  The payload layout is:
 
     Offset Type        Field
     0x0    uint8_t[20] Password Hash (binary hash value)
-    0x14   ...         Username (NUL-terminated variable-length)
+    0x14   ...         Username (NUL-terminated)
     x+0x0  uint32_t    Client Capabilities
     x+0x4  uint32_t    Client Version
 
@@ -95,12 +139,24 @@ Capabilities bit 0 is set.
 
 The server responds with Server Auth Reply.
 
+### Client Set Usermask (0x81)
+Enables or disables receiving from a channel.  The payload layout is:
+
+    Offset Type     Field
+    0x0    ...      Username (NUL-terminated)
+    x+0x0  uint32_t Channel Flags
+
+There may be one or more usermasks in a message.
+
+The Channel Flags field is a bitmask where a set bit indicates the client
+wishes to receive from a channel.
+
 ### Client Set Channel Info (0x82)
 Channel parameters from a client.  The payload layout is:
 
     Offset Type     Field
     0x0    uint16_t Channel Parameter Size (bytes)
-    0x2    ...      Channel Name (NUL-terminated, variable-length)
+    0x2    ...      Channel Name (NUL-terminated)
     x+0x0  int16_t  Volume (dB gain, 0=0dB, 10=1dB, -30=-3dB, etc)
     x+0x2  int8_t   Pan [-128, 127]
     x+0x3  uint8_t  Flags
@@ -111,6 +167,47 @@ more channels described in one message.  If there are no channels then the
 payload is empty and zero length.
 
 TODO document Flags field
+
+### Client Upload Interval Begin (0x83)
+Informs the server of a new interval.  The payload layout is:
+
+    Offset Type        Field
+    0x0    uint8_t[16] GUID (binary)
+    0x10   uint32_t    Estimated Size
+    0x14   uint8_t[4]  FourCC
+    0x18   uint8_t     Channel Index
+
+### Client Upload Interval Write (0x84)
+Transfers audio data to the server.  The payload layout is:
+
+    Offset Type        Field
+    0x0    uint8_t[16] GUID (binary)
+    0x10   uint8_t     Flags
+    0x11   ...         Audio Data
+
+If the Flag field bit 0 is set then the upload is complete.
+
+### Chat Message (0xc0)
+A chat message.  The payload layout is:
+
+    Offset Type Field
+    0x0    ...  Command (NUL-terminated)
+    a+0x0  ...  Argument 1 (NUL-terminated)
+    b+0x0  ...  Argument 2 (NUL-terminated)
+    c+0x0  ...  Argument 3 (NUL-terminated)
+    d+0x0  ...  Argument 4 (NUL-terminated)
+
+The client-to-server commands are:
+
+* MSG &lt;text&gt; -- broadcasts a message
+* PRIVMSG &lt;username&gt; &lt;text&gt; -- sends a message to a user
+* TOPIC &lt;text&gt; -- sets the server topic (requires permissions)
+
+The server-to-client commands are:
+
+* MSG &lt;username&gt; &lt;text&gt; -- a broadcast message
+* PRIVMSG &lt;username&gt; &lt;text&gt; -- a private message
+* TOPIC &lt;text&gt; -- server topic change
 
 ### Client Keepalive (0xfd)
 Sent periodically by client.  It has no payload.
