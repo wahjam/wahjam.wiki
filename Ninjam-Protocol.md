@@ -202,12 +202,15 @@ The client-to-server commands are:
 * MSG &lt;text&gt; -- broadcasts a message
 * PRIVMSG &lt;username&gt; &lt;text&gt; -- sends a message to a user
 * TOPIC &lt;text&gt; -- sets the server topic (requires permissions)
+* ADMIN topic|kick|bpm|bpi &lt;value&gt; -- administrator commands
+
+A client-to-server MSG may be !vote bpm|bpi &lt;value&gt;.  This allows users to change the bpm and bpi settings.
 
 The server-to-client commands are:
 
 * MSG &lt;username&gt; &lt;text&gt; -- a broadcast message
 * PRIVMSG &lt;username&gt; &lt;text&gt; -- a private message
-* TOPIC &lt;text&gt; -- server topic change
+* TOPIC &lt;username&gt; &lt;text&gt; -- server topic change
 * PART &lt;username&gt; -- user leaves server
 
 ### Client Keepalive (0xfd)
