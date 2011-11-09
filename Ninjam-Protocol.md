@@ -211,7 +211,9 @@ The server-to-client commands are:
 * MSG &lt;username&gt; &lt;text&gt; -- a broadcast message
 * PRIVMSG &lt;username&gt; &lt;text&gt; -- a private message
 * TOPIC &lt;username&gt; &lt;text&gt; -- server topic change
+* JOIN &lt;username&gt; -- user enters server
 * PART &lt;username&gt; -- user leaves server
+* USERCOUNT &lt;users&gt; &lt;maxusers&gt; -- server status
 
 ### Client Keepalive (0xfd)
 Sent periodically by client.  It has no payload.
