@@ -208,6 +208,7 @@ The server-to-client commands are:
 * MSG &lt;username&gt; &lt;text&gt; -- a broadcast message
 * PRIVMSG &lt;username&gt; &lt;text&gt; -- a private message
 * TOPIC &lt;text&gt; -- server topic change
+* PART &lt;username&gt; -- user leaves server
 
 ### Client Keepalive (0xfd)
 Sent periodically by client.  It has no payload.
