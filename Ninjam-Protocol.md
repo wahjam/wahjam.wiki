@@ -1,14 +1,35 @@
-# Concepts
+# Ninjam Protocol
 
-TODO
+This document describes the Ninjam network protocol used to provide online
+music collaboration.  The protocol is not standardized and this document was
+created by studying the source code to the Ninjam curses client 0.01a and
+server 0.06.
 
-Client
-Server
-User
-Channel
-Interval
-Beats Per Minute (Tempo)
-Beats Per Interval
+## Overview
+
+A Ninjam session is hosted by a server which must be reachable by all clients
+who wish to join.  Clients authenticate, exchange control messages, and
+transfer audio with the server.  The server is used for all communication and
+clients never connect to each other directly.  This makes the protocol friendly
+to firewalls and Network Address Translation (NAT) found in broadband routers.
+
+Upon connecting to the server a client must authenticate.  It is possible to
+password-protect accounts but anonymous access without credentials may be
+permitted.
+
+An authenticated client can share a number of audio channels with other
+participants.  Each channel typically represents a digital audio source such as
+a recording interface or a software instrument.
+
+Time is divided into intervals which allow each client to upload audio that
+other clients will receive and play when the next interval starts.  Therefore
+clients do not play audio together in real-time; audio from remote clients is
+always delayed by one interval.  This design recognizes the fact that latency
+on the internet is too high for real-time audio collaboration.
+
+The tempo is defined by the Beats Per Minute (bpm) and Beats Per Interval (bpi)
+session settings.  Clients typically offer metronome functionality based on the
+bpm setting to enable musicians to play in time.
 
 # Protocol
 
