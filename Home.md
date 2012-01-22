@@ -25,5 +25,6 @@ This is a fork of Ninjam, we're trying to restart development of this excellent 
 
 ## Developer documentation
 
+* [[How to submit a patch]]
 * [[Roadmap/1.0]] -- What needs to be done for our first release
 * [[Ninjam Protocol]] -- Network protocol documentation
