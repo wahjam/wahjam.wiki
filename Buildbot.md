@@ -8,4 +8,4 @@ It's normal that developers do not have access to all operating systems that Wah
 
 If you are a regular contributor then please get in touch with Stefan Hajnoczi (stefanha@gmail.com) to set up buildbot access - this will let you build test patches before they are committed.
 
-If you are not a regular contributor then rest assured that the buildbot will catch build failures that make it through patch review.  Please go ahead an submit patches even if you cannot test across all operating systems.
+If you are not a regular contributor then rest assured that the buildbot will catch build failures that make it through patch review.  Please go ahead and submit patches even if you cannot test across all operating systems.
