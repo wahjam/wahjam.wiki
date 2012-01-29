@@ -3,6 +3,9 @@ The wahjam.git/master branch is monitored for changes and automatically rebuilt.
 ## Buildbot web interface
 http://buildbot.wahjam.org
 
+## Failure notifications Atom/RSS feed
+These [Atom](http://buildbot.wahjam.org/atom?failures_only=true) and [RSS](http://buildbot.wahjam.org/rss?failures_only=true) feeds provide failure notifications.
+
 ## Build testing your patches
 It's normal that developers do not have access to all operating systems that Wahjam runs on.
 
