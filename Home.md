@@ -27,6 +27,6 @@ This is a fork of NINJAM, we're trying to restart development of this excellent 
 
 * [[How to submit a patch]]
 * [[Roadmap/1.0]] -- What needs to be done for our first release
-* [[Ideas]] -- Future features you may want to implement
+* [Wishlist](https://github.com/wahjam/wahjam/issues?milestone=2&state=open) -- Ideas and suggested features
 * [[Buildbot]] -- Continuous integration keeps our code working
 * [[Ninjam Protocol]] -- Network protocol documentation
