@@ -1,6 +1,6 @@
 Wahjam lets you play with other musicians online.  It works on Windows, Mac OS X, and Linux and is open source GPL software.
 
-This is a fork of Ninjam, we're trying to restart development of this excellent software.
+This is a fork of NINJAM, we're trying to restart development of this excellent software.
 
 ## Get the code
 
@@ -27,5 +27,6 @@ This is a fork of Ninjam, we're trying to restart development of this excellent 
 
 * [[How to submit a patch]]
 * [[Roadmap/1.0]] -- What needs to be done for our first release
+* [[Ideas]] -- Future features you may want to implement
 * [[Buildbot]] -- Continuous integration keeps our code working
 * [[Ninjam Protocol]] -- Network protocol documentation
