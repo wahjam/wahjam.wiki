@@ -2,6 +2,18 @@ Wahjam lets you play with other musicians online.  It works on Windows, Mac OS X
 
 This is a fork of NINJAM, we're trying to restart development of this excellent software.
 
+## Nightly builds
+
+No stable release is available yet but you can try a nightly build.  **These builds are unstable and contain the latest in-development code.**
+
+Download nightly builds of the Wahjam client for [Windows](http://buildbot.wahjam.org/nightly/wahjam-nightly.zip) and [Linux amd64](http://buildbot.wahjam.org/nightly/wahjam-nightly.tar.bz2).
+
+Linux requirements:
+
+* Qt 4 (`libqt4`)
+* PortAudio (`libportaudio`)
+* Ogg and Vorbis (`libogg` and `libvorbis`)
+
 ## Get the code
 
 1. Make sure you have the Git version control system installed.  See http://git-scm.com/ for downloads and more information.
