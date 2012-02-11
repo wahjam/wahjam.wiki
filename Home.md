@@ -1,5 +1,7 @@
 Wahjam lets you play with other musicians online.  It works on Windows, Mac OS X, and Linux and is open source GPL software.
 
+Check out the [[Screenshots]]!
+
 This is a fork of NINJAM, we're trying to restart development of this excellent software.
 
 ## Nightly builds
