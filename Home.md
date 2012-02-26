@@ -6,6 +6,7 @@ Wahjam is a fork of NINJAM and remains compatible with the network protocol.
 
 * [[Screenshots]]
 * [[Documentation]]
+* [[Development]]
 
 ## Nightly builds
 
