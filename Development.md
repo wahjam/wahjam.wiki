@@ -18,5 +18,6 @@
 * [[How to submit a patch]]
 * [[Roadmap/1.0]] -- What needs to be done for our first release
 * [Wishlist](https://github.com/wahjam/wahjam/issues?milestone=2&state=open) -- Ideas and suggested features
+* [Google Summer of Code 2012 project ideas](https://github.com/wahjam/wahjam/issues?milestone=3&state=open)
 * [[Buildbot]] -- Continuous integration keeps our code working
 * [[Ninjam Protocol]] -- Network protocol documentation
