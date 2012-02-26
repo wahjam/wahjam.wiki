@@ -1,8 +1,9 @@
-Wahjam lets you play with other musicians online.  It works on Windows, Mac OS X, and Linux and is open source GPL software.
+Wahjam lets you play with other musicians - just plug in your instrument or microphone and start jamming!  It works on Windows, Mac OS X, and Linux and is open source GPL software.
 
-Check out the [[Screenshots]]!
+Wahjam is a fork of NINJAM, we're trying to restart development of this excellent software.
 
-This is a fork of NINJAM, we're trying to restart development of this excellent software.
+* [[Screenshots]]
+* [[Documentation]]
 
 ## Nightly builds
 
@@ -10,11 +11,13 @@ No stable release is available yet but you can try a nightly build.  **These bui
 
 Download nightly builds of the Wahjam client for [Windows](http://buildbot.wahjam.org/nightly/wahjam-nightly.zip) and [Linux amd64](http://buildbot.wahjam.org/nightly/wahjam-nightly.tar.bz2).
 
-Linux requirements:
+Linux requirements: Qt 4 (`libqt4`), PortAudio (`libportaudio`), Ogg and Vorbis (`libogg` and `libvorbis`)
 
-* Qt 4 (`libqt4`)
-* PortAudio (`libportaudio`)
-* Ogg and Vorbis (`libogg` and `libvorbis`)
+## How to contact us
+
+* Use the Issue Tracker (see top) for bug reports.
+* Chat on #wahjam IRC on irc.oftc.net.
+* Email wahjam@googlegroups.com or join the mailing list at http://groups.google.com/group/wahjam.
 
 ## Get the code
 
@@ -30,12 +33,6 @@ Linux requirements:
 * Write wiki documentation on building and using the software.
 * Good at making websites?  Help us make ours at http://wahjam.org/.
 * Send pull requests with your code changes.
-
-## How to contact us
-
-* Use the Issue Tracker (see top) for bug reports.
-* Chat on #wahjam IRC on irc.oftc.net.
-* Email wahjam@googlegroups.com or join the mailing list at http://groups.google.com/group/wahjam.
 
 ## Developer documentation
 
