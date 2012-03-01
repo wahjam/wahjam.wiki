@@ -43,3 +43,16 @@ This is a challenging project that aims to shape the future of the Wahjam client
 The goal is a next-generation Qt client that reimplements the GUI using declarative and scripting languages - with a basic API to show that extension development is possible.  Since Summer of Code is only 12 weeks we do not expect a full reimplementation of the Wahjam Qt client, but you should aim to produce a solid subset of client functionality.
 
 * **Mentors:** Stefan "stefanha" Hajnoczi &lt;stefanha@gmail.com&gt;, Ikkei "tea_" Shimomura &lt;ikkei.shimomura@gmail.com&gt;
+
+### Time synchronization with third-party software
+Wahjam works well on its own but currently has no way to synchronize tempo with external audio software such as Digital Audio Workstations (DAW) or DJing software.  As a result, it often takes several tries to synchronize drum loops or samples with Wahjam's metronome.
+
+There are several mechanisms to synchronize time between audio applications, depending on the audio API.  Wahjam uses PortAudio for cross-platform audio.  PortAudio provides time stamps internally but no way to synchronize with external applications.
+
+Your task is to investigate how to solve this problem, preferrably in a cross-platform way.  Perhaps adding MIDI support to Wahjam will make it possible to use MIDI timing information and work with a wide variety of audio applications.  Alternatively it may be possible to contribute patches to the PortAudio library and work together with their community to extend the API.  Finally, audio APIs such as JACK offer time synchronization support and it may be possible to bypass PortAudio in some cases.
+
+* **Paper on PortAudio timing:** <http://www.rossbencina.com/static/writings/portaudio_sync_acmc2003.pdf>
+* **PortAudio**: <http://www.portaudio.com/>
+* **JACK**: <http://jackaudio.org/>
+* **Issue tracker:** [Issue 20](https://github.com/wahjam/wahjam/issues/20)
+* **Mentor**: Stefan Hajnoczi &lt;stefanha@gmail.com&gt;, "stefanha" on IRC
