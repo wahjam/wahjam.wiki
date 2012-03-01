@@ -32,3 +32,14 @@ Ikkei Shimomura has developed a HTML5 demo to demonstrate this concept, see the 
 * **HTML5 demo:** <http://bit.ly/_FlyMeToTheMoon>
 * **Issue tracker:** [Issue 36](https://github.com/wahjam/wahjam/issues/36)
 * **Mentor:** Ikkei Shimomura &lt;ikkei.shimomura@gmail.com&gt;, "tea_" on IRC
+
+### Scriptable GUI and extensions support
+The current Wahjam Qt GUI client is written entirely in C++.  It does not make use of declarative GUI design languages or support extensions.
+
+In order to open up the possibilities of Wahjam and attract a wider developer community, a new client architecture has been discussed for Wahjam 2.0.  The idea is to push out as much client functionality as makes sense into declarative languages and scripting.  The core of Wahjam would be a set of classes exposed to Javascript which model the client and network protocol.  The GUI would make use of this API and extension scripts would be possible to add menus, chat features, and so on.
+
+This is a challenging project that aims to shape the future of the Wahjam client.  Prior experience with Javascript, especially Firefox or Chrome extensions, is preferred.  Experience with Qt is also a plus.
+
+The goal is a next-generation Qt client that reimplements the GUI using declarative and scripting languages - with a basic API to show that extension development is possible.  Since Summer of Code is only 12 weeks we do not expect a full reimplementation of the Wahjam Qt client, but you should aim to produce a solid subset of client functionality.
+
+* **Mentors:** Stefan "stefanha" Hajnoczi &lt;stefanha@gmail.com&gt;, Ikkei "tea_" Shimomura &lt;ikkei.shimomura@gmail.com&gt;
