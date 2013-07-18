@@ -19,6 +19,20 @@ Every jam session has a tempo in beats per minute (BPM) and an interval length i
 
 _TODO_
 
+## Linux
+### From the github repository
+Use your package manager to install git and qt4 (make sure you have the ``qmake`` tool installed), and then issue the following commands :
+
+``$ git clone https://github.com/wahjam/wahjam.git``
+
+``$ cd wahjam``
+
+``$ qmake``
+
+``$ make``
+
+``$ sudo make install``
+
 # Configuring audio
 
 _TODO_
