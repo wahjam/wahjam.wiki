@@ -1,6 +1,6 @@
 Wahjam lets you play with other musicians - just plug in your instrument or microphone and start jamming!  It works on Windows, Mac OS X, and Linux and is open source GPL software.
 
-Wahjam is a fork of NINJAM and remains compatible with the network protocol.
+Wahjam is a fork of NINJAM and remains compatible with the network protocol.  It also includes support for the jammr online jamming platform.
 
 ![Wahjam screenshot](http://vmsplice.net/~stefan/wahjam-small-screenshot.png)
 
