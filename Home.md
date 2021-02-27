@@ -4,6 +4,8 @@ Wahjam is a fork of NINJAM and remains compatible with the network protocol.  It
 
 ![Wahjam screenshot](http://vmsplice.net/~stefan/wahjam-small-screenshot.png)
 
+[![Gitter](https://badges.gitter.im/wahjam/community.svg)](https://gitter.im/wahjam/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+
 * [[Screenshots]]
 * [[Documentation]]
 * [[Development]]
